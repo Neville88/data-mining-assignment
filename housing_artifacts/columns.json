@@ -1,0 +1,19 @@
+{
+  "target": "TAX",
+  "numeric": [
+    "CRIM",
+    "AC",
+    "INDUS",
+    "LS",
+    "PR",
+    "RM",
+    "AGE",
+    "DIS",
+    "RAD",
+    "PTRATIO",
+    "DMT",
+    "LSTAT",
+    "MO"
+  ],
+  "categorical": []
+}
